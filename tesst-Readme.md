@@ -15,7 +15,8 @@ Phần mềm giúp hỗ trợ sinh viên lập **thời khóa biểu** hợp lý
 * Javascript ([Jquery](//jquery.com))
 * PHP & MySQL
 
-### Phân chia công việc trên [PivotalTracker](https://www.pivotaltracker.com/n/projects/1266230)
+### Phân chia công việc trên PivotalTracker
+[Create Timetable UET (Public)](https://www.pivotaltracker.com/n/projects/1266230)
 
 
 Các thành viên trong dự án: [Trần Văn Tú](https://github.com/tutv95), [Trần Minh Quý](https://github.com/quytm), [Bùi Minh Thái](https://github.com/thaibm), [Nguyễn Tiến Minh](https://github.com/minhnt58), [Nguyễn Văn Thành](https://github.com/thanhnv58).
