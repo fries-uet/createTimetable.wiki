@@ -18,6 +18,6 @@ Phần mềm giúp hỗ trợ sinh viên lập **thời khóa biểu** hợp lý
 ### Phân chia công việc trên [PivotalTracker](https://www.pivotaltracker.com/n/projects/1266230)
 
 
-Các thành viên trong dự án: [Trần Văn Tú](https://github.com/tutv95), Trần Minh Quý, Bùi Minh Thái, Nguyễn Tiến Minh, Nguyễn Văn Thành.
+Các thành viên trong dự án: [Trần Văn Tú](https://github.com/tutv95), [Trần Minh Quý](https://github.com/quytm), [Bùi Minh Thái](https://github.com/thaibm), [Nguyễn Tiến Minh](https://github.com/minhnt58), [Nguyễn Văn Thành](https://github.com/thanhnv58).
 
 Giáo viên hướng dẫn: Trương Anh Hoàng.
