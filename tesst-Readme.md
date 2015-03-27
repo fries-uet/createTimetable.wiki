@@ -19,4 +19,5 @@ Phần mềm giúp hỗ trợ sinh viên lập **thời khóa biểu** hợp lý
 
 
 Các thành viên trong dự án: Trần Văn Tú, Trần Minh Quý, Bùi Minh Thái, Nguyễn Tiến Minh, Nguyễn Văn Thành.
+</br>
 Giáo viên hướng dẫn: Trương Anh Hoàng.
